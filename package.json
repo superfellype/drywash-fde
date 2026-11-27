@@ -1,6 +1,6 @@
 {
   "name": "minha-drywash",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,14 +11,15 @@
     "start": "node server.mjs",
     "seed": "node scripts/seed.mjs",
     "test": "node --test scripts/*.test.mjs",
-    "build": "node --check server.mjs && node --check lib/core.mjs && node --check public/portal.js && node --check lib/records.mjs",
+    "build": "node --check server.mjs && node --check lib/core.mjs && node --check public/portal.js && node --check lib/records.mjs && node --check lib/cloud-store.mjs && node --check public/experience-motion.js",
     "dev:next": "next dev",
     "build:next": "next build",
     "start:next": "next start"
   },
-  "optionalDependencies": {
-    "next": "^16.0.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "@vercel/blob": "2.9.0"
   }
 }

@@ -1,0 +1,40 @@
+/* Local variable fonts — OFL licensed, Fontsource Variable 5.3.0. */
+@font-face{font-family:Manrope;src:url('/fonts/manrope-latin.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url('/fonts/inter-latin.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+:root{--font-ui:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-display:Manrope,Inter,system-ui,sans-serif;font-family:var(--font-ui)}
+h1,h2,h3,.brand,.metric strong,.huge,.twin-summary strong{font-family:var(--font-display)}
+button,input,select,textarea{font-family:var(--font-ui)}
+
+/* Motion mini owns dialog entry; CSS remains the fallback. */
+.motion-enabled .modalback>.modal{animation:none}
+
+/* 2.1 — calm operational hierarchy, practical forms and comfortable targets. */
+:root{--blue:#003da5;--yellow:#ffd200;--radius-control:10px;--radius-panel:14px;--focus-ring:#003da5;--input-bg:#fff;--input-border:#b9c7d7;--surface-tint:#f6f8fb;--field-error:#a92336;--control-height:44px;--font-size-ui:14px}
+[data-theme=dark]{--blue:#9cc3ff;--focus-ring:#ffd200;--input-bg:#172538;--input-border:#586980;--surface-tint:#233247;--field-error:#ff9ca8}
+body{font-size:var(--font-size-ui);font-optical-sizing:auto}
+.side .nav{font-size:13px;min-height:43px;line-height:1.35}
+.side .nav.active{box-shadow:inset 3px 0 var(--yellow);background:#244571}
+.top{min-height:68px}.content{padding-top:32px}
+h1,h2,h3{letter-spacing:-.035em}h1{line-height:1.08}h2{line-height:1.25}
+.page-head .eyebrow,.panel-head .eyebrow{letter-spacing:.10em}.page-head p{font-size:14px;max-width:64ch}
+.panel,.metric,.unit-card,.agent-tile{border-radius:var(--radius-panel)}
+.metric .label,.panel-head p,.cell-sub{font-size:12px}.metric small{font-size:12px}.metric strong{font-weight:750}
+.primary,.secondary,.danger,.accent{min-height:var(--control-height);border-radius:var(--radius-control);font-size:13px;font-weight:650;line-height:1.25}
+.primary{background:#003da5;color:#fff}.primary:hover{background:#002d7c}.primary:disabled{opacity:.7;cursor:wait}
+.secondary:hover{background:var(--surface-tint)}
+.field{font-weight:650;line-height:1.4;font-size:13px;gap:7px;margin-bottom:0;min-width:0;color:var(--ink)}
+.field input,.field select,.field textarea,.search-field input{font-size:14px;font-weight:400;letter-spacing:0}
+.field input,.field select,.field textarea{background:var(--input-bg);border:1px solid var(--input-border);border-radius:var(--radius-control);min-height:var(--control-height);padding:11px 13px;transition:border-color .16s,box-shadow .16s;line-height:1.4}
+.field select{padding-right:28px}.field textarea{min-height:90px}.field input:disabled{background:var(--surface-tint);color:var(--muted);opacity:1}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--focus-ring);box-shadow:0 0 0 3px color-mix(in srgb,var(--focus-ring) 20%,transparent)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px}.side button:focus-visible{outline-color:var(--yellow)}
+.field :is(input,select,textarea)[aria-invalid=true],.field :is(input,select,textarea):user-invalid{border-color:var(--field-error)}
+.login-form form,.modal form{display:grid;gap:17px}.login-form form .muted{margin-bottom:0}.login-form form .demo-note{margin-top:3px}
+.modal{width:min(690px,100%);padding:28px 30px 24px;border-radius:18px;max-height:calc(100dvh - 48px);box-shadow:0 22px 72px #071b4040;overscroll-behavior:contain;scrollbar-width:thin}
+.modal .eyebrow{color:var(--muted);font-size:11px;letter-spacing:.11em}.modal h2{font-size:clamp(24px,3vw,30px);font-weight:760;margin:9px 40px 20px 0}.modal h2+p.muted{font-size:13px;margin-top:-10px;max-width:60ch}
+.modal .formgrid{gap:16px}.modal .actions{position:sticky;bottom:-24px;padding:16px 0 8px;margin:2px 0 -8px;background:var(--surface);border-top:1px solid var(--line);z-index:1;gap:10px}.modal .actions .primary{min-width:134px}
+.modal form .error:empty{display:none}.modal form .error:not(:empty){background:color-mix(in srgb,var(--field-error) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--field-error) 30%,var(--line));color:var(--field-error);padding:11px 13px;border-radius:9px;margin:0;font-size:13px;font-weight:500}
+.modal form:has([type=submit]:disabled){cursor:progress}.modal .modal-x{width:40px;height:40px;right:18px;top:18px}
+@media(min-width:701px){.modal form:not(:has(.formgrid)) {grid-template-columns:repeat(2,minmax(0,1fr))}.modal form:not(:has(.formgrid))>.actions,.modal form:not(:has(.formgrid))>.error,.modal form:not(:has(.formgrid))>.field:has(textarea){grid-column:1/-1}}
+@media(max-width:700px){.content{padding-top:20px}.top{min-height:60px}.side .nav{font-size:12px;min-height:44px}.modalback{padding:8px;align-items:end}.modal{width:100%;padding:22px 18px 20px;max-height:calc(100dvh - 16px);border-radius:17px 17px 10px 10px}.modal .actions{bottom:-20px;padding-bottom:8px}.modal .actions .primary{flex:1}.modal .formgrid{grid-template-columns:1fr}.field input,.field select,.field textarea{font-size:16px}.primary,.secondary,.danger,.accent{min-height:44px}.icon-btn{min-height:40px;min-width:40px}.metric .label,.metric small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

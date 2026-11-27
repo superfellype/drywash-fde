@@ -1,8 +1,12 @@
-# DryWash FDE — DryWash OS 2.0
+# DryWash FDE — DryWash OS 2.1
 
 **Prova de conceito independente | Desafio Forward Deployed Engineer — HeadOffice × DryWash**
 
 Desenvolvido por Luiz Fellype Coelho como solução de contingência para preservar a entrega durante bloqueios de build, publicação e importação no App Builder. A tentativa de importação por ZIP retornou HTTP 404 (`BUILDER_ERROR — Not found`); a causa-raiz ainda não foi confirmada. O código executa localmente e não depende do builder.
+
+## Release 2.1
+
+[Contrato de execução / auto-prompt](./docs/RELEASE_2_1.md) · [Evidências, configuração de nuvem e limitações](./docs/RELEASE_2_1_STATUS.md).
 
 ## Comece em menos de um minuto
 
@@ -19,7 +23,7 @@ npm start
 | Ambiente | Estado |
 |---|---|
 | HeadOffice | Workspace e quatro IAgentes criados; integração operacional completa não validada |
-| DryWash OS 2.0 local | Backend funcional com dados sintéticos e quatro testes automatizados aprovados |
+| DryWash OS 2.1 local | Backend funcional com dados sintéticos e seis testes automatizados aprovados |
 | Importação e publicação no App Builder | Pendente; HTTP 404 observado |
 | Integração real com os agentes, CRM e WhatsApp | Pendente; eventos locais são simulações identificadas |
 | Produção e QA visual E2E automatizado | Não validados |
