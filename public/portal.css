@@ -23,3 +23,9 @@ button[aria-busy="true"]{cursor:progress}
 @media(hover:hover){.nav:not(.active):hover,.secondary:hover{background:var(--soft)}.primary:hover{filter:brightness(.92)}}
 @media(max-width:700px){.table-wrap{margin-inline:-4px;padding:0 4px}.toolbar{align-items:stretch}.toolbar select{min-height:42px;flex:1 1 44%}.toolbar .secondary{min-height:42px}.modal .actions{bottom:-16px}.modalback{align-content:start;padding-top:max(12px,env(safe-area-inset-top))}}
 @media(pointer:coarse){.nav,.secondary,.primary,.accent,.hero-outline,.icon-btn,.link,.cal-event,.switch button{min-height:44px}.link{padding:7px 4px}.icon-btn{min-width:44px}}
+
+/* Dedicated customer portal: personal service cards, no operations widgets. */
+.customer-cards,.customer-quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:16px 0}
+.customer-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow);min-width:0}
+.customer-card h3{font-size:20px;letter-spacing:-.035em}.customer-card p,.customer-card small{color:var(--muted)}.customer-card strong{font-size:27px;font-family:Manrope,sans-serif}.customer-card-top,.customer-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;flex-wrap:wrap}.customer-card-bottom{margin-top:auto;padding-top:8px}.customer-quick button:hover{border-color:var(--blue)}.customer-quick button:focus-visible{outline-offset:4px}.customer-shell .panel .customer-card{box-shadow:none}.customer-shell .hero{margin-bottom:12px}
+@media(max-width:700px){.customer-cards,.customer-quick{grid-template-columns:1fr;gap:10px}.customer-card{padding:16px}.customer-shell .hero h1{font-size:29px}}
